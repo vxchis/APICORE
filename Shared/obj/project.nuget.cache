@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6JnkZRedlBA=",
+  "success": true,
+  "projectFilePath": "D:\\04.Code\\01.NET\\API_Core\\Shared\\Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC Market\\.nuget\\packages\\sequentialguid\\4.0.6\\sequentialguid.4.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

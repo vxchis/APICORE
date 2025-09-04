@@ -1,0 +1,14 @@
+D:\04.Code\01.NET\API_Core\Infrastructure\bin\Debug\net9.0\Infrastructure.deps.json
+D:\04.Code\01.NET\API_Core\Infrastructure\bin\Debug\net9.0\Infrastructure.dll
+D:\04.Code\01.NET\API_Core\Infrastructure\bin\Debug\net9.0\Infrastructure.pdb
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfoInputs.cache
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfo.cs
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.dll
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\refint\Infrastructure.dll
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.pdb
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\ref\Infrastructure.dll
+D:\04.Code\01.NET\API_Core\Infrastructure\bin\Debug\net9.0\Infrastructure.runtimeconfig.json
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.AssemblyReference.cache
+D:\04.Code\01.NET\API_Core\Infrastructure\obj\Debug\net9.0\Infrastructure.genruntimeconfig.cache
